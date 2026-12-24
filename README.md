@@ -1,6 +1,6 @@
 # unslop-ui
 
-**Tire a gororoba da tela: 10 regras para o seu site ou app parar de ter cara de feito por IA.**
+**Tire o slop da tela: 10 regras para o seu site ou app parar de ter cara de feito por IA.**
 
 ![A mesma tela antes e depois das regras](img/antes-depois.png)
 
