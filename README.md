@@ -6,6 +6,12 @@
 
 [Read in English](README.en.md)
 
+## O vídeo
+
+[![Prévia do vídeo Tire o slop do seu site](video/previa.gif)](video/tire-o-slop.mp4)
+
+As 10 regras em 63 segundos. Clique na prévia para ver inteiro, com som.
+
 ## Como usar
 
 **Não programa?** Abra a [LISTA.md](LISTA.md), copie o bloco e cole na IA que faz o seu site.
@@ -46,7 +52,8 @@ não uma prova.
 ## Crédito
 
 As regras são do vídeo ["How to unslop your UI, part 1"](https://x.com/gkurttech/status/2136014514784989589), de
-[@gkurttech](https://x.com/gkurttech). O texto em português, os cuidados marcados com **[nosso]** e o teste são deste
+[@gkurttech](https://x.com/gkurttech). O vídeo daqui
+segue a estrutura do dele, refeito do zero em português, com trilha própria. O texto em português, os cuidados marcados com **[nosso]** e o teste são deste
 repositório, que não tem ligação com o autor do vídeo.
 
 ---

@@ -6,6 +6,12 @@
 
 [Leia em português](README.md)
 
+## The video
+
+[![Preview of the video, in Portuguese](video/previa.gif)](video/tire-o-slop.mp4)
+
+The 10 rules in 63 seconds, in Portuguese. Click the preview for the full video with sound.
+
 ## Install
 
 ```bash
@@ -29,7 +35,8 @@ One round each, on a screen built for the test, scored on the skill's own rules:
 ## Credit
 
 The rules come from ["How to unslop your UI, part 1"](https://x.com/gkurttech/status/2136014514784989589) by
-[@gkurttech](https://x.com/gkurttech). The Portuguese text, the additions marked **[nosso]** and the test are ours. This
+[@gkurttech](https://x.com/gkurttech). The video here
+follows the structure of the original, rebuilt from scratch in Portuguese with its own soundtrack. The Portuguese text, the additions marked **[nosso]** and the test are ours. This
 repository is not affiliated with the video's author.
 
 ---
