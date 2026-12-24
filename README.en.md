@@ -8,7 +8,7 @@
 
 ## The video
 
-[![Preview of the video, in Portuguese](video/previa.gif)](video/tire-o-slop.mp4)
+[![Preview of the video, in Portuguese](video/previa.gif)](https://cdn.jsdelivr.net/gh/aliborhothamud/unslop-ui-skill@main/video/tire-o-slop.mp4)
 
 The 10 rules in 63 seconds, in Portuguese. Click the preview for the full video with sound.
 

@@ -8,7 +8,7 @@
 
 ## O vídeo
 
-[![Prévia do vídeo Tire o slop do seu site](video/previa.gif)](video/tire-o-slop.mp4)
+[![Prévia do vídeo Tire o slop do seu site](video/previa.gif)](https://cdn.jsdelivr.net/gh/aliborhothamud/unslop-ui-skill@main/video/tire-o-slop.mp4)
 
 As 10 regras em 63 segundos. Clique na prévia para ver inteiro, com som.
 
